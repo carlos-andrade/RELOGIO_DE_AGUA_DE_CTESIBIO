@@ -1,0 +1,13 @@
+{
+  "run_id": "20261116T114116Z",
+  "finished_at": "2026-11-16T11:44:14.173478+00:00",
+  "queries": 35,
+  "providers": [
+    "openalex",
+    "crossref",
+    "internet_archive"
+  ],
+  "unique_results": 500,
+  "errors": 26,
+  "max_results_per_provider_query": 20
+}
