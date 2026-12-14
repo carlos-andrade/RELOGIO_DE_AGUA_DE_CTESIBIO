@@ -1,9 +1,9 @@
 # Relatório de Validação V1 — Ctesíbio
 
-- Rodada: rodada-47834607785
-- Data UTC: 2026-12-07T13:54:35.642680+00:00
-- Registros lidos: **592**
-- Registros aproveitáveis estruturalmente: **592**
+- Rodada: rodada-49374843991
+- Data UTC: 2026-12-14T19:38:39.449146+00:00
+- Registros lidos: **616**
+- Registros aproveitáveis estruturalmente: **616**
 - Ocorrências: **0**
 
 ## Limite metodológico
@@ -12,14 +12,15 @@ Esta etapa valida integridade estrutural, metadados, URLs e duplicidade. Ela nã
 
 ## Classes preliminares
 
-- A: 53
-- B: 486
-- E: 53
+- A: 52
+- B: 508
+- C: 1
+- E: 55
 
 ## Provedores
 
-- crossref: 390
-- openalex: 202
+- crossref: 405
+- openalex: 211
 
 ## Ocorrências
 
